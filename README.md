@@ -1,17 +1,22 @@
 # Daily Task Tracker
 
-A minimalist, responsive web application to manage daily tasks. Built with HTML5, CSS3, and Vanilla JavaScript.
+A minimalist, professional web application to manage daily tasks. Built with HTML5, CSS3, and Vanilla JavaScript.
 
-## 🚀 Features
-- **Add Tasks:** Quick entry for daily goals.
+## 🚀 Live Demo
+**View the app here:** [https://md8226-del.github.io/Daily-task-tracker/](https://md8226-del.github.io/Daily-task-tracker/)
+
+## 🛠️ Features
+- **Add Tasks:** Create up to 15 tasks (prevents empty entries).
 - **Persistence:** Uses `localStorage` to save tasks even after refreshing the browser.
-- **Constraints:** Maximum of 15 tasks to prevent clutter; prevents empty task entries.
-- **Task Management:** Mark tasks as complete or delete them when finished.
-- **Filtering:** Filter tasks by 'All', 'Pending', or 'Completed' status.
-- **Edit Capability:** Modify existing tasks on the fly.
+- **Task Management:** Mark tasks as complete (strike-through) or delete them.
+- **Filters:** View "All", "Pending", or "Completed" tasks.
+- **Modern Design:** Responsive UI with gradients and smooth animations.
 
-## 🛠️ Tech Stack
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+)
-- **Storage:** Web Storage API (localStorage)
-- **Deployment:** GitHub Pages
+## 📖 How to Run This Project
+To run this project on your local machine, follow these steps:
+
+1. **Clone the Repository:**
+   Click the green **Code** button at the top of this page and select **Download ZIP**, or use the command:
+   ```bash
+   git clone [https://github.com/md8226-del/Daily-task-tracker.git](https://github.com/md8226-del/Daily-task-tracker.git)
 
