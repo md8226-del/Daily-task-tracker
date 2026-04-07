@@ -1,0 +1,20 @@
+body { font-family: sans-serif; background: #eef2f3; display: flex; justify-content: center; padding: 40px; }
+.container { background: white; padding: 25px; border-radius: 8px; width: 400px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+
+.input-group { display: flex; margin-bottom: 15px; }
+input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 4px 0 0 4px; }
+#addBtn { border-radius: 0 4px 4px 0; background: #27ae60; color: white; border: none; cursor: pointer; }
+
+.filters { display: flex; gap: 5px; margin-bottom: 15px; }
+.filter-btn { flex: 1; padding: 5px; font-size: 0.8rem; border: 1px solid #ddd; background: white; cursor: pointer; border-radius: 4px; }
+.filter-btn.active { background: #3498db; color: white; border-color: #3498db; }
+
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; padding: 10px; border-bottom: 1px solid #eee; gap: 10px; }
+.task-text { flex: 1; cursor: pointer; }
+.done { text-decoration: line-through; color: gray; }
+
+.edit-input { flex: 1; padding: 5px; }
+.btn-group { display: flex; gap: 5px; }
+.del-btn { color: #e74c3c; cursor: pointer; border: none; background: none; font-weight: bold; }
+.edit-btn { color: #f39c12; cursor: pointer; border: none; background: none; }
